@@ -667,7 +667,7 @@
         }
 
         // Plate ID micro-label
-        ctx.font = '600 9px "IBM Plex Mono", monospace';
+        ctx.font = '600 9px "Barlow", sans-serif';
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
         ctx.fillStyle = p.hit ? '#F4F3EF' : (p.isStop ? '#FFFFFF' : '#090A0C');
@@ -717,7 +717,7 @@
       // Live mil-radian coordinate tag beside reticle
       const milX = ((pointer.x - 0.5) * 10).toFixed(1);
       const milY = ((0.5 - pointer.y) * 6).toFixed(1);
-      ctx.font = '500 10px "IBM Plex Mono", monospace';
+      ctx.font = '500 10px "Barlow", sans-serif';
       ctx.textAlign = 'left';
       ctx.fillStyle = 'rgba(244, 243, 239, 0.82)';
       ctx.fillText((milX >= 0 ? '+' : '') + milX + ' / ' + (milY >= 0 ? '+' : '') + milY + ' MIL', rx + 14, ry - 12);
@@ -737,7 +737,7 @@
       ctx.lineTo(width, stripTop);
       ctx.stroke();
 
-      ctx.font = '500 9px "IBM Plex Mono", monospace';
+      ctx.font = '500 9px "Barlow", sans-serif';
       ctx.fillStyle = '#9CA3AF';
       ctx.fillText('ACOUSTIC // SHOT-TIMER TRACE', 12, stripTop + 13);
 

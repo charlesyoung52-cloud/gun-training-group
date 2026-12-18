@@ -23,7 +23,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 
   <script type="application/ld+json">
@@ -92,7 +92,7 @@
   <header class="site-header">
     <div class="container site-header__inner">
       <a href="index.html" class="brand-logo" aria-label="Gun Training Group Home">
-        <img src="assets/logo-gtg.svg" alt="Gun Training Group" width="248" height="36" />
+        <img src="assets/images/gtg-logo-banner.png" alt="Gun Training Group" width="112" height="54" />
       </a>
 
       <nav class="main-nav" aria-label="Primary Navigation">
@@ -107,8 +107,16 @@
       </nav>
 
       <div class="header-actions">
-        <button type="button" class="btn btn-primary btn-sm" data-magnetic data-book-course="any">
-          Assign Bay &rarr;
+        <a href="tel:18002484894" class="header-phone" aria-label="Call Gun Training Group">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>(800) 248-4894</span>
+        </a>
+        <button type="button" class="btn btn-esr-header" data-book-course="any">
+          <span class="btn-esr-header__stack">
+            <span class="btn-esr-header__top">BOOK</span>
+            <span class="btn-esr-header__sub">TRAINING BAY</span>
+          </span>
+          <span class="btn-esr-header__arrow" aria-hidden="true">&#8599;</span>
         </button>
         <button type="button" class="mobile-menu-toggle" data-mobile-toggle aria-expanded="false" aria-label="Toggle navigation menu">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
@@ -132,101 +140,104 @@
   </header>
 
   <main id="main-content">
-    <!-- Hero with Live Interactive Ballistic & Shot-Timer Dry-Fire HUD -->
-    <section class="hero">
-      <canvas id="gtg-ambient-canvas" aria-hidden="true"></canvas>
-      <div class="hero__blueprint-rails"></div>
-      <div class="container">
-        <div class="hero__top-meta">
-          <span>DOC // GTG-FIELD-SYLLABUS-2026</span>
-          <span>CHI 41.88&deg;N &middot; DAL 32.78&deg;N &middot; MKE 43.04&deg;N &middot; HOU 29.76&deg;N</span>
-          <span>RATIO // 1:1 PRIVATE &amp; SMALL SQUAD</span>
+    <!-- Eagle Sports Range-Inspired Full-Bleed Dark Hero -->
+    <section class="hero hero--esr">
+      <img
+        src="assets/images/hero-academy.jpg"
+        alt="Gun Training Group certified instructor coaching a student on an indoor firing line"
+        class="hero-esr__bg"
+        width="1600"
+        height="1000"
+      />
+      <div class="hero-esr__overlay" aria-hidden="true"></div>
+
+      <div class="container hero-esr__main">
+        <!-- Left Column (1.5fr) -->
+        <div class="hero-esr__copy">
+          <div class="esr-eyebrow">GUN TRAINING GROUP &mdash; CHI &middot; DAL &middot; MKE &middot; HOU</div>
+
+          <h1 class="hero-esr__title">
+            <span class="reveal-mask"><span style="display:block;" data-hero-reveal>NATIONWIDE PREMIER</span></span>
+            <span class="reveal-mask"><span style="display:block;" class="hero-esr__accent" data-hero-reveal>FIREARMS TRAINING</span></span>
+            <span class="reveal-mask"><span style="display:block;" class="hero-esr__accent" data-hero-reveal>EXPERIENCE.</span></span>
+          </h1>
+
+          <div class="hero-esr__emphasis-wrap">
+            <div class="hero-esr__emphasis">1-ON-1 PRIVATE INSTRUCTION</div>
+          </div>
+
+          <p class="hero-esr__subtitle">
+            Structured 1-on-1 &amp; small-squad mentorship across 4 metro hubs.
+          </p>
+
+          <p class="hero-esr__body">
+            32 certified courses spanning first-time safety, zero-ammo optical laser, state concealed carry, CQB, and six competitive shooting sports &mdash; a safety-first curriculum built for responsible shooters with zero range ego.
+          </p>
+
+          <div class="hero-esr__ctas">
+            <a href="#catalog" class="btn btn-esr-primary">
+              EXPLORE 32 COURSES <span aria-hidden="true">&#8599;</span>
+            </a>
+            <button type="button" class="btn btn-esr-outline" data-book-course="beg-pistol-safety">
+              FIRST-TIME PISTOL ($99.99) <span aria-hidden="true">&#8599;</span>
+            </button>
+          </div>
         </div>
 
-        <div class="hero__grid">
+        <!-- Right Column (1fr, bottom-aligned dispatch card) -->
+        <aside class="hero-esr__card" aria-label="National Dispatch and Bay Reservation">
+          <div class="esr-eyebrow">GUN TRAINING GROUP DISPATCH</div>
+          <a href="about.html" class="hero-esr__card-address">
+            Chicago &middot; Dallas &middot; Milwaukee &middot; Houston
+          </a>
+          <div class="hero-esr__card-hours">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>9AM &ndash; 9PM Daily &middot; Private &amp; Small Squad</span>
+          </div>
+          <a href="tel:18002484894" class="hero-esr__card-phone">(800) 248-4894</a>
+          <button type="button" class="btn btn-esr-primary hero-esr__card-btn" data-book-course="any">
+            RESERVE FIRING BAY <span aria-hidden="true">&#8599;</span>
+          </button>
+        </aside>
+      </div>
+
+      <!-- Bottom 5-Card Quick-Nav Strip -->
+      <div class="container hero-esr__quicknav" aria-label="Training Tracks Quick Navigation">
+        <a href="#catalog" class="hero-esr__qcard">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="21" height="21" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
           <div>
-            <span class="spec-kicker eyebrow--dark">Vetted Certified Instructors // Cold-Range Discipline</span>
-            <h1 class="hero__title">
-              <span class="reveal-mask"><span style="display:block;" data-hero-reveal>Firearms instruction</span></span>
-              <span class="reveal-mask"><span style="display:block;" data-hero-reveal>built for deliberate</span></span>
-              <span class="reveal-mask"><span style="display:block;" data-hero-reveal>human mechanics.</span></span>
-            </h1>
-            <p class="hero__lead">
-              No overcrowded classrooms and no range ego. Whether you are verifying a chamber for the very first time, qualifying for a state Concealed Carry License, coaching a junior shooter, or cutting tenths off your USPSA splits, our mentors work beside you 1-on-1 across Chicago, Dallas, Milwaukee, and Houston.
-            </p>
-
-            <div class="hero__ctas">
-              <a href="#catalog" class="btn btn-primary btn-lg" data-magnetic>Inspect 32-Course Ledger &darr;</a>
-              <button type="button" class="btn btn-outline-dark btn-lg" data-magnetic data-book-course="beg-pistol-safety">
-                First-Time Pistol ($99.99)
-              </button>
-              <a href="concealed-carry-tactical.html#laser" class="btn btn-outline-dark btn-lg">
-                Zero-Ammo Laser ($99)
-              </a>
-            </div>
-
-            <div class="hero__spec-strip">
-              <div class="spec-cell">
-                <div class="spec-cell__key">SYLLABI</div>
-                <div class="spec-cell__val">32 Courses</div>
-              </div>
-              <div class="spec-cell">
-                <div class="spec-cell__key">REGIONAL BAYS</div>
-                <div class="spec-cell__val">04 Hubs</div>
-              </div>
-              <div class="spec-cell">
-                <div class="spec-cell__key">DISCIPLINES</div>
-                <div class="spec-cell__val">11 Tracks</div>
-              </div>
-              <div class="spec-cell">
-                <div class="spec-cell__key">TUITION RANGE</div>
-                <div class="spec-cell__val">$65 - $250</div>
-              </div>
-            </div>
+            <div class="hero-esr__qtitle">32 COURSES</div>
+            <div class="hero-esr__qsub">$65 &ndash; $250 Tuition</div>
           </div>
-
-          <!-- Right Column: Live Interactive 60fps Ballistic & Shot-Timer Dry-Fire Lab -->
-          <div class="hud-console" aria-label="Interactive Optical Laser and Steel Challenge Shot-Timer Simulator">
-            <div class="hud-console__topbar">
-              <span class="hud-lamp">
-                <span class="hud-lamp__led ready" id="hud-status-led"></span>
-                <span id="hud-status-text">OPTICAL TELEMETRY // SMOKE &amp; HOPE 5-PLATE</span>
-              </span>
-              <span style="color:#9ca3af;">SCSA-12.5YD</span>
-            </div>
-
-            <div class="hud-viewport" id="gtg-hud-viewport" title="Move cursor to track stadia reticle; click plates or run timed drill">
-              <img src="assets/images/hero-academy.jpg" alt="Gun Training Group instructor coaching student on indoor range firing line" width="800" height="530" />
-              <canvas id="gtg-ballistic-canvas"></canvas>
-            </div>
-
-            <div class="hud-console__telemetry">
-              <div class="hud-metric">
-                <div class="hud-metric__label">Shot Timer</div>
-                <div class="hud-metric__value" id="hud-val-timer">0.00s</div>
-              </div>
-              <div class="hud-metric">
-                <div class="hud-metric__label">Best Split</div>
-                <div class="hud-metric__value" id="hud-val-split">--</div>
-              </div>
-              <div class="hud-metric">
-                <div class="hud-metric__label">Plates Hit</div>
-                <div class="hud-metric__value" id="hud-val-plates">0 / 5</div>
-              </div>
-              <div class="hud-metric">
-                <div class="hud-metric__label">String Rating</div>
-                <div class="hud-metric__value" id="hud-val-factor">LIVE</div>
-              </div>
-            </div>
-
-            <div class="hud-console__controls">
-              <span class="hud-hint" id="hud-drill-hint">Click any steel target plate above, or test your reaction time on the shot timer.</span>
-              <button type="button" class="btn btn-primary btn-sm" id="hud-start-drill">
-                Run 5-Plate Drill
-              </button>
-            </div>
+        </a>
+        <a href="beginners-youth.html" class="hero-esr__qcard">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="21" height="21" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <div>
+            <div class="hero-esr__qtitle">BEGINNERS &amp; YOUTH</div>
+            <div class="hero-esr__qsub">3-Hr Private &amp; Ladies</div>
           </div>
-        </div>
+        </a>
+        <a href="concealed-carry-tactical.html" class="hero-esr__qcard">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="21" height="21" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          <div>
+            <div class="hero-esr__qtitle">CONCEALED CARRY</div>
+            <div class="hero-esr__qsub">State CCL &amp; Renewals</div>
+          </div>
+        </a>
+        <a href="shooting-sports.html" class="hero-esr__qcard">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="21" height="21" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          <div>
+            <div class="hero-esr__qtitle">SHOOTING SPORTS</div>
+            <div class="hero-esr__qsub">USPSA, IDPA &amp; 3-Gun</div>
+          </div>
+        </a>
+        <a href="concealed-carry-tactical.html#laser" class="hero-esr__qcard">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="21" height="21" aria-hidden="true"><path d="M2 12h4"/><path d="M18 12h4"/><path d="M12 2v4"/><path d="M12 18v4"/><circle cx="12" cy="12" r="4"/></svg>
+          <div>
+            <div class="hero-esr__qtitle">OPTICAL LASER</div>
+            <div class="hero-esr__qsub">Zero-Ammo Dry-Fire</div>
+          </div>
+        </a>
       </div>
     </section>
 
@@ -670,7 +681,7 @@
       <div class="footer-grid">
         <div class="footer-col">
           <a href="index.html" class="brand-logo" style="margin-bottom:1.1rem;">
-            <img src="assets/logo-gtg.svg" alt="Gun Training Group" width="236" height="34" />
+            <img src="assets/images/gtg-logo-banner.png" alt="Gun Training Group" width="236" height="34" />
           </a>
           <p style="font-size:0.88rem;line-height:1.65;margin-bottom:1.1rem;">
             Private 1-on-1 and small-squad firearms safety, statutory concealed carry, optical laser dry-fire, CQB, and competitive shooting sports mentorship across the United States.
