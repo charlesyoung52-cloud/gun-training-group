@@ -1,0 +1,20 @@
+# Gun Training Group
+
+> Gun Training Group (https://guntraininggroup.net) is a national firearms safety, concealed carry, tactical, and competitive shooting sports mentorship academy with active regional hubs in Chicago (IL), Dallas (TX), Milwaukee (WI), and Houston (TX). All courses are led 1-on-1 or in small private groups by vetted, insured, and certified firearms instructors.
+
+- Website: https://guntraininggroup.net
+- Full AI Knowledge Base: https://guntraininggroup.net/llms-full.txt
+- Sitemap: https://guntraininggroup.net/sitemap.xml
+- Toll-Free Phone: 800-248-4894
+- Email: info@guntraininggroup.com
+
+## Pages & Core Programs
+
+- [Home — Gun Training Group](https://guntraininggroup.net/): Overview of GTG's safety-first mentorship model, 4 metro hubs, 6 core training tracks, and interactive course finder.
+- [All 32 Courses & Interactive Booking Catalog](https://guntraininggroup.net/courses.html): Complete 32-course pricing and booking catalog ($65–$250) across 11 training categories.
+- [Beginners, Ladies-Only & Youth Safety](https://guntraininggroup.net/beginners-youth.html): 3-hour introductory pistol, shotgun, rifle, holster, ladies-only ($75), and parent/guardian-supervised youth firearm safety ($75).
+- [Concealed Carry, On-Site Laser & Tactical CQB](https://guntraininggroup.net/concealed-carry-tactical.html): State Concealed Carry Permit ($150) & Renewal ($65), 100% zero-live-ammunition On-Site Laser Training ($99), Basic Defensive Pistol ($125), and CQB Pistol/Rifle/Shotgun ($225).
+- [Competitive Shooting Sports Academy](https://guntraininggroup.net/shooting-sports.html): Structured Intro, Skills & Drills, and Advanced coaching across USPSA, IDPA, MultiGun (3-Gun), Steel Challenge, Shotgun Sports, and Cowboy Action.
+- [About GTG & Four Regional Hubs](https://guntraininggroup.net/about.html): Operating hours for Chicago, Dallas, Milwaukee, and Houston, plus Eagle Sports Range partner resource details.
+- [Student Registration & Instructor Onboarding](https://guntraininggroup.net/register.html): Online student enrollment and certified instructor credential verification.
+- [Contact & Private / Corporate Groups](https://guntraininggroup.net/contact.html): Direct phone/email channels and custom quotes for executives, teachers, families, and organizations.

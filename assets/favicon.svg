@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" fill="#0A0B0D"/>
+  <rect x="1" y="1" width="62" height="62" stroke="#262930" stroke-width="2"/>
+  <!-- Corner Registration Brackets -->
+  <path d="M10 18V10H18M46 10H54V18M54 46V54H46M18 54H10V46" stroke="#F4F3EF" stroke-width="2"/>
+  <!-- Precision Stadia Crosshair -->
+  <line x1="32" y1="14" x2="32" y2="25" stroke="#F4F3EF" stroke-width="2"/>
+  <line x1="32" y1="39" x2="32" y2="50" stroke="#F4F3EF" stroke-width="2"/>
+  <line x1="14" y1="32" x2="25" y2="32" stroke="#F4F3EF" stroke-width="2"/>
+  <line x1="39" y1="32" x2="50" y2="32" stroke="#F4F3EF" stroke-width="2"/>
+  <rect x="29" y="29" width="6" height="6" fill="#FF4D00"/>
+</svg>

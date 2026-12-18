@@ -1,0 +1,16 @@
+{
+  "name": "Gun Training Group",
+  "short_name": "GTG",
+  "description": "Private 1-on-1 and small-squad firearms safety, concealed carry, optical laser, CQB, and competitive shooting sports instruction.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#f2f2f0",
+  "theme_color": "#f2f2f0",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

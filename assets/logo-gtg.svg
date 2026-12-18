@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 48" fill="none">
+  <!-- Neutral Charcoal Precision Stadia Block -->
+  <rect x="1" y="3" width="42" height="42" fill="#141517"/>
+  <path d="M8 14V10H12M32 10H36V14M36 34V38H32M12 38H8V34" stroke="#F2F2F0" stroke-width="1.6"/>
+  <line x1="22" y1="11" x2="22" y2="19" stroke="#F2F2F0" stroke-width="1.6"/>
+  <line x1="22" y1="29" x2="22" y2="37" stroke="#F2F2F0" stroke-width="1.6"/>
+  <line x1="11" y1="24" x2="19" y2="24" stroke="#F2F2F0" stroke-width="1.6"/>
+  <line x1="25" y1="24" x2="33" y2="24" stroke="#F2F2F0" stroke-width="1.6"/>
+  <rect x="19.5" y="21.5" width="5" height="5" fill="#C84312"/>
+  <!-- Uniform Poised Bold Wordmark -->
+  <text x="54" y="23" fill="#141517" font-family="'Archivo', 'Helvetica Neue', Arial, sans-serif" font-size="18.5" font-weight="800" letter-spacing="0.03em">GUN TRAINING GROUP</text>
+  <rect x="54" y="31" width="6" height="6" fill="#C84312"/>
+  <text x="66" y="37" fill="#5C6066" font-family="'Archivo', 'Helvetica Neue', Arial, sans-serif" font-size="9.2" font-weight="700" letter-spacing="0.08em">CHICAGO · DALLAS · MILWAUKEE · HOUSTON</text>
+</svg>
